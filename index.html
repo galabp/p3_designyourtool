@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Cover System — Industrial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- p5.js -->
+  <script src="libraries/p5.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="container">
+
+    <!-- PANEL IZQUIERDO -->
+    <div id="ui">
+      <h1>COVER SYSTEM</h1>
+      <p class="subtitle">Industrial Print</p>
+
+      <input type="file" id="imgInput" class="control" accept="image/*">
+
+      <label>Contraste</label>
+      <input type="range" id="contrast" min="80" max="220" value="150" class="control">
+
+      <label>Error</label>
+      <input type="range" id="offset" min="0" max="20" value="6" class="control">
+
+      <label>Ruido</label>
+      <input type="range" id="grain" min="0" max="50" value="18" class="control">
+
+      <label>Escala imagen</label>
+      <input type="range" id="imgScale" min="0.6" max="1.15" step="0.01" value="1.00" class="control">
+
+      <label>Paleta</label>
+      <select id="paletteSelect" class="control">
+        <option value="black">BW</option>
+        <option value="red">Red</option>
+        <option value="concrete">Concrete</option>
+        <option value="beige">Beige</option>
+      </select>
+
+      <label>Fondo</label>
+      <input type="color" id="bgColor" value="#ffffff" class="control">
+
+      <label>Texto</label>
+      <input type="text" id="labelText" value="UNTITLED" class="control">
+
+      <label>Tamaño texto</label>
+      <input type="range" id="textSize" min="10" max="80" value="20" class="control">
+
+      <button id="savePNG">Export</button>
+
+    </div>
+
+    <!-- PANEL DERECHO (canvas) -->
+    <div id="canvas-container"></div>
+
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
